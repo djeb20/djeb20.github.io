@@ -148,8 +148,10 @@ margin-bottom: 20px; /* add space between publications */
 }
 
 .publication-image img {
-    width: 125px; /* Adjust image width as needed */
-    height: auto;
+    display: block;
+    width: 125px;
+    height: 100px;
+    object-fit: contain;
 }
 
 .publication, .talk, .project {
@@ -331,7 +333,11 @@ margin-bottom: 20px; /* add space between publications */
         margin-left: 0;
         margin-bottom: 12px;
     }
-    .publication-image img, .talk-image img {
+    .publication-image img {
+        width: 100px;
+        height: 80px;
+    }
+    .talk-image img {
         width: 100px;
     }
     .talk-line {

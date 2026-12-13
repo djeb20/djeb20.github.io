@@ -15,7 +15,8 @@
 <body>
     <header>
         <nav style="font-size: 14pt;">
-            <a href="#papers">Research</a>
+            <a href="#research">Research</a>
+            <a href="#papers">Papers</a>
             <a href="#projects">Projects</a>
             <a href="#talks">Talks</a>
             <a href="#news">News</a>
@@ -27,7 +28,7 @@
             <img src="assets/img/headshot.jpg" alt="Daniel Beechey">
             <div>
                 <h1>Daniel Beechey</h1>
-                <p style="margin-top: -20px;">Core Researcher, H Company, London</p>
+                <p style="margin-top: -20px;">RL Researcher, H Company, London</p>
                 <p class="email" style="margin-bottom: 16px;"><a href="mailto:daniel.jacob.beechey(at)gmail.com">moc.liamg@yehceeb.bocaj.leinad</a></p>
                 <div class="social-media-links">
                     <a href="assets/docs/cv-daniel-beechey.pdf" target="_blank"><img src="assets/icons/cv.svg" alt="CV"></a>
@@ -38,7 +39,8 @@
             </div>
         </div>
         <section id="summary">
-            <p>Researcher at <a href="https://hcompany.ai/" target="_blank" style="color: inherit;">H Company</a>, using RL to train computer-use agents. Previously a research scientist on the AI Agents team at <a href="https://www.noahlab.com.hk/en" target="_blank" style="color: inherit;">Huawei's Noah's Ark Lab</a>, with a PhD on explainable RL from the <a
+            <p>Researcher at <a href="https://hcompany.ai/" target="_blank" style="color: inherit;">H Company</a>, post-training LLM-based computer-use agents with RL.</p>
+            <p>Previously a research scientist on the AI Agents team at <a href="https://www.noahlab.com.hk/en" target="_blank" style="color: inherit;">Huawei's Noah's Ark Lab</a>, training mobile-use agents, with a PhD on explainable RL from the <a
                 href="https://bathrllab.github.io/" target="_blank" style="color: inherit;">Bath Reinforcement Learning Lab</a>.</p>
             <p>If you want to chat about anything, feel free to <a href="https://calendar.app.google/zJVPaPe5sfhXK1gE7" target="_blank">book a time</a> in my weekly open slot.</p>
         </section>
@@ -47,17 +49,33 @@
             <p>If work ever makes it into media then write about it here.</p>
         </section> -->
         <section id="research">
-            <h2>Interests</h2>
+            <h2>Research</h2>
 
-            <p>I'm interested in all things reinforcement learning. Currently, I'm focusing on building LLM-based agents that continuously learn by setting, pursuing, and verifying their own goals (<a href="https://arxiv.org/pdf/2606.20622" target="_blank">2025</a>).</p>
+            <p>I'm interested in how AI agents learn from their own experience. At H Company, I work on how agents can learn long, multi-step tasks in real software, using large-scale RL.</p>
 
-            <p>Previously, I studied how to explain reinforcement learning agents, identifying their behaviour, outcomes, and predictions as meaningful aspects of interaction worth understanding (<a href="https://proceedings.mlr.press/v202/beechey23a/beechey23a.pdf" target="_blank">2023</a>). This involved developing a theoretical framework to derive these explanations (<a href="https://arxiv.org/pdf/2505.07797" target="_blank">2025</a>) and creating scalable methods to approximate them in practice (<a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/204e1588746cd47df9f61f7acd14014c-Paper-Conference.pdf" target="_blank">2025</a>).</p>
+            <p>At Huawei, I worked on agents that continuously learn by setting, pursuing, and verifying their own goals, and built an open-source pipeline for training them with online RL (<a href="https://arxiv.org/pdf/2606.20622" target="_blank">2026</a>).</p>
 
-            <p>More broadly, a common thread in how I think about intelligence is bounded rationality: how intelligence emerges as a necessary adaptation for agents operating with limited resources in a world far more complex than themselves. I'm also drawn to conversations that question the foundations of reinforcement learning, exploring how our assumptions about agents and environments shape the algorithms and conceptual models we design.</p>
+            <p>During my PhD, I studied how to explain reinforcement learning agents, identifying their behaviour, outcomes, and predictions as aspects of interaction worth understanding (<a href="https://proceedings.mlr.press/v202/beechey23a/beechey23a.pdf" target="_blank">2023</a>). This involved developing a theoretical framework to derive these explanations (<a href="https://arxiv.org/pdf/2505.07797" target="_blank">2025</a>), creating scalable methods to approximate them in practice (<a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/204e1588746cd47df9f61f7acd14014c-Paper-Conference.pdf" target="_blank">2025</a>), and studying how they affect people's reliance on agents (<a href="https://openreview.net/pdf?id=099yUmkgyW" target="_blank">2026</a>).</p>
+
+            <p>More broadly, I think about intelligence through bounded rationality: how it emerges as a necessary adaptation for agents operating with limited resources in a world far more complex than themselves. I'm also drawn to questions about the foundations of reinforcement learning, such as how our assumptions about agents and environments shape the algorithms and conceptual models we design.</p>
 
         </section>
         <section id="papers">
             <h2>Papers</h2>
+
+            <div class="publication">
+                <div class="publication-container">
+                    <div class="publication-image">
+                        <img src="assets/img/explanation-mechanism.png" alt="A ship navigation grid with icebergs and an island, each cell shaded by its contribution to the agent's move">
+                    </div>
+                    <div class="publication-content">
+                        <h3><strong>Explanation Mechanism Influences Human Reliance on Reinforcement Learning Agents</strong> </h3>
+                        <p>Xuying Zhong, Daniel Beechey, et al.</p>
+                        <p>NeurIPS, 2026</p>
+                        <p><a href="https://openreview.net/pdf?id=099yUmkgyW" target="_blank">Paper</a></p>
+                    </div>
+                </div>
+            </div>
 
             <div class="publication">
                 <div class="publication-container">
@@ -67,7 +85,7 @@
                     <div class="publication-content">
                         <h3><strong>Darwin Mobile Agent: A Roadmap for Self-Evolution</strong> </h3>
                         <p>Daniel Beechey, Derek Yuen, Jianheng Liu, et al.</p>
-                        <p>Preprint, 2025</p>
+                        <p>Preprint, 2026</p>
                         <p><a href="https://arxiv.org/pdf/2606.20622" target="_blank">Paper</a> | <a href="https://ai-agents-2030.github.io/Darwin-Mobile-Agent/" target="_blank">Project</a> | <a href="https://github.com/ai-agents-2030/darwin-mobile-agent" target="_blank">Code</a></p>
                     </div>
                 </div>
@@ -199,6 +217,9 @@
             <h2>News</h2>
             <div class="news-list-container">
                 <ul class="news-list">
+                    <li data-year="2026"><strong>Oct. 2026:</strong> New blog post: <a class="news-mention" href="https://hcompany.ai/blog/lab-notes-nemotron-3.5-super-vl" target="_blank"><em>Post-training Nemotron 3.5 Super VL for computer use</em></a>.</li>
+                    <li data-year="2026"><strong>Sep. 2026:</strong> Released <a class="news-mention" href="https://hcompany.ai/blog/holo4" target="_blank"><em>Holo4</em></a>, H Company's family of generalist computer-use models!</li>
+                    <li data-year="2026"><strong>Sep. 2026:</strong> <a class="news-mention" href="https://openreview.net/pdf?id=099yUmkgyW" target="_blank"><em>Paper</em></a> on how explanations shape human reliance on RL agents accepted at NeurIPS!</li>
                     <li data-year="2026"><strong>Sep. 2026:</strong> Gave a talk at the Mila RL Sofa.</li>
                     <li data-year="2026"><strong>Sep. 2026:</strong> Joined H Company full time as a Core Researcher!</li>
                     <li data-year="2026"><strong>Aug. 2026:</strong> Gave a talk at the Cohere Labs Open Science Community.</li>
